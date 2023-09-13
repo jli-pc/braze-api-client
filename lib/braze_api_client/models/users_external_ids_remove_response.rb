@@ -234,7 +234,5 @@ module BrazeClient
         value
       end
     end
-
   end
-
 end

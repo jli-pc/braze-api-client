@@ -14,6 +14,8 @@ require 'cgi'
 
 module BrazeClient
   class RestApi
+    include CatalogApi
+
     attr_accessor :api_client
 
     def initialize(api_client = ApiClient.default)

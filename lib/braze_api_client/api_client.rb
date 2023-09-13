@@ -69,7 +69,9 @@ module BrazeClient
         end
       end
 
-      if opts[:return_type]
+      if opts[:return_type] == 'json'
+        data = JSON.parse(response.body).with_indifferent_access
+      elsif opts[:return_type].present?
         data = deserialize(response, opts[:return_type])
       else
         data = nil
