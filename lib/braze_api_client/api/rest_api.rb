@@ -14,7 +14,9 @@ require 'cgi'
 
 module BrazeClient
   class RestApi
+    include ApiHelpers
     include CatalogApi
+    include SubscriptionGroupsApi
 
     attr_accessor :api_client
 

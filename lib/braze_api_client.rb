@@ -27,7 +27,9 @@ require 'braze_api_client/models/users_identify_response'
 require 'braze_api_client/models/users_track_response'
 
 # APIs
+require 'braze_api_client/api/api_helpers'
 require 'braze_api_client/api/catalog_api'
+require 'braze_api_client/api/subscription_groups_api'
 require 'braze_api_client/api/rest_api'
 
 module BrazeClient

@@ -80,25 +80,5 @@ module BrazeClient
       
       return data, status_code, headers
     end
-
-    def log(message)
-      @api_client.config.logger.debug(message) if @api_client.config.debugging
-    end
-
-    def default_options(operation)
-      {
-        operation: operation.to_sym,
-        header_params: default_headers,
-        auth_names: ['bearerAuth'],
-        return_type: 'json'        
-      }
-    end
-
-    def default_headers
-      {
-        'Accept' => @api_client.select_header_accept(['application/json']),
-        'Content-Type' => @api_client.select_header_content_type(['application/json'])
-      }
-    end
   end
 end
